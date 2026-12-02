@@ -1,20 +1,45 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Truth-Seeker — Faith Journey: Bible AI & Daily Devotional
 
-# Run and deploy your AI Studio app
+A **Bible study app** with an AI Bible chat, daily devotionals, a journal and a community prayer wall.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/2b232dba-5971-4e13-b3c8-dd4173e2d3b1
+- **Bible Chat** — ask questions and get compassionate, scripture-grounded answers (Gemini API)
+- **Daily devotionals** — a fresh verse and reflection every day
+- **Journal** — personal notes and reflections
+- **Community Prayer Wall** — shared prayer requests
+- **Dashboard** — daily verses, reading progress and quick access
+- "Sage & Olive" aesthetic with smooth, app-like transitions
 
-## Run Locally
+## Tech stack
 
-**Prerequisites:**  Node.js
+- React 19 + Vite + TypeScript
+- Tailwind CSS
+- Firebase / Firestore (auth, journal, prayer wall) with strict security rules
+- Google Gemini API (`@google/genai`) for the Bible chat
+- React Router, `motion` for animations, `lucide-react` icons
 
+## Run locally
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+**Prerequisites:** Node.js
+
+```bash
+npm install
+```
+
+Set your keys in `.env.local` (see `.env.example` — Gemini API key and Firebase config), then:
+
+```bash
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
